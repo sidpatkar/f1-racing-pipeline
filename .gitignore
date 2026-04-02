@@ -1,0 +1,14 @@
+delta_lake/
+output/
+data/raw/*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+derby.log
+metastore_db/
+spark-warehouse/
