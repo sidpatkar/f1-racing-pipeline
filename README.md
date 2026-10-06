@@ -1,5 +1,7 @@
 # F1 Racing Data Pipeline
 
+**PySpark + Delta Lake lakehouse on Ergast F1 data, run locally. Started from a Databricks course project; rebuild planned.**
+
 A data engineering pipeline that processes Formula 1 racing data using PySpark and Delta Lake, following the medallion architecture (bronze/silver/gold layers).
 
 Built as a local alternative to a cloud-based Databricks project, after encountering Azure workspace issues during coursework. The core data engineering patterns - schema enforcement, multi-table joins, incremental loads, and Delta Lake operations - are identical to what you'd run on a Databricks cluster.
