@@ -9,6 +9,7 @@ dist/
 build/
 .venv/
 venv/
+.env
 derby.log
 metastore_db/
 spark-warehouse/
